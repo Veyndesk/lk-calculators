@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sri Lanka Calculators – NIC, Salary &amp; APIT, CEB Bill, Loan</title>
+<meta name="description" content="Free Sri Lanka calculators: NIC number to birthday, take-home salary with APIT and EPF, CEB electricity bill and loan or lease instalments. Current 2026 rates.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://veyndesk.github.io/lk-calculators/">
+<link rel="alternate" hreflang="en" href="https://veyndesk.github.io/lk-calculators/"><link rel="alternate" hreflang="si" href="https://veyndesk.github.io/lk-calculators/"><link rel="alternate" hreflang="x-default" href="https://veyndesk.github.io/lk-calculators/">
+<meta name="theme-color" content="#f5f6f8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0d12" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Veyndesk">
+<meta property="og:title" content="Sri Lanka Calculators – NIC, Salary &amp; APIT, CEB Bill, Loan"><meta property="og:description" content="Free Sri Lanka calculators: NIC number to birthday, take-home salary with APIT and EPF, CEB electricity bill and loan or lease instalments. Current 2026 rates.">
+<meta property="og:url" content="https://veyndesk.github.io/lk-calculators/"><meta property="og:image" content="https://veyndesk.github.io/lk-calculators/og-image.png"><meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="si_LK">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="vendor/fonts/noto-sans-sinhala-sinhala-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/tools.css">
+<style>
+@font-face{font-family:"Noto Sans Sinhala";font-weight:400;font-display:swap;src:url(vendor/fonts/noto-sans-sinhala-sinhala-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Noto Sans Sinhala";font-weight:700;font-display:swap;src:url(vendor/fonts/noto-sans-sinhala-sinhala-700-normal.woff2) format("woff2")}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Sinhala","Iskoola Pota",sans-serif}
+.si{font-family:"Noto Sans Sinhala","Iskoola Pota","Nirmala UI",sans-serif}
+textarea{font:inherit;font-size:18px;line-height:1.7;width:100%;min-height:150px;padding:14px;border:1px solid var(--border);border-radius:14px;background:var(--surface-2);color:var(--text);resize:vertical}
+textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.out{font-size:clamp(20px,4.6vw,26px);line-height:1.75;min-height:120px;white-space:pre-wrap;overflow-wrap:anywhere;padding:14px;border-radius:14px;background:var(--surface);border:1px dashed var(--border)}
+.out:empty::before{content:attr(data-empty);color:var(--muted);font-size:16px}
+.answer{border-left:4px solid var(--accent);background:var(--surface);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.answer p{margin:0}
+.map-table{width:100%;border-collapse:collapse;font-size:15px}
+.map-table th,.map-table td{padding:8px 10px;border-bottom:1px solid var(--border);text-align:left}
+.map-table th{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.map-table td.si{font-size:22px}
+.map-table code{font-size:14px}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.cols{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.updated{font-size:13px;color:var(--muted);margin:6px 0 0}
+
+.form{display:grid;gap:12px}
+.form label.field{font-size:14px}
+.big-in{font-size:22px!important;font-family:var(--mono);min-height:56px!important;letter-spacing:.02em}
+.lines{display:grid;gap:0;margin:0}
+.lines>div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--border);font-size:15.5px}
+.lines>div:last-child{border-bottom:0}
+.lines{min-width:0}.lines>div>span{min-width:0}.lines b{font-family:var(--mono);text-align:right;overflow-wrap:anywhere;font-size:15px}
+.lines .total{font-weight:700;font-size:17px}
+.lines .minus b{color:var(--bad)}
+.err{color:var(--bad);font-size:14.5px;margin:8px 0 0;min-height:1.4em}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.chips button{min-height:36px;padding:4px 12px;font-size:13.5px;border-radius:99px;font-family:var(--mono);font-weight:500}
+.rates-note{font-size:13.5px;color:var(--muted)}
+.map-table td.num,.map-table th.num{text-align:right;font-family:var(--mono)}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "@id": "https://veyndesk.github.io/lk-calculators/#app", "name": "Sri Lanka Calculators", "alternateName": ["Sri Lanka online calculators"], "url": "https://veyndesk.github.io/lk-calculators/", "description": "Free Sri Lanka calculators: NIC number to birthday, take-home salary with APIT and EPF, CEB electricity bill and loan or lease instalments. Current 2026 rates.", "inLanguage": ["en", "si"], "applicationCategory": "FinanceApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "dateModified": "2026-12-10", "featureList": ["NIC number decoder and old/new NIC converter", "Salary, APIT (PAYE), EPF and ETF calculator", "CEB domestic electricity bill calculator", "Loan and lease instalment calculator"], "publisher": {"@type": "Organization", "name": "Veyndesk", "url": "https://veyndesk.github.io/", "sameAs": ["https://github.com/veyndesk"]}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Sri Lanka Calculators", "item": "https://veyndesk.github.io/lk-calculators/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Are these calculators free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. All calculators are free, with no sign-up and no ads."}}, {"@type": "Question", "name": "Are the rates up to date?", "acceptedAnswer": {"@type": "Answer", "text": "Each page shows the rate table it uses and the date it took effect. The salary calculator uses the APIT table in force since 1 April 2025, and the CEB calculator uses the domestic tariff effective 11 May 2026."}}, {"@type": "Question", "name": "Is my NIC number or salary stored?", "acceptedAnswer": {"@type": "Answer", "text": "No. Every calculation runs in your browser. Nothing is sent to a server."}}]}]}</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#2f6bff"/><text x="16" y="22" text-anchor="middle" font-size="15" font-weight="800" fill="#fff" font-family="system-ui, sans-serif">Rs</text></svg><span>Sri Lanka Calculators<small>by Veyndesk</small></span></a>
+    <div class="spacer"></div>
+    <a class="btn small-btn" href="./#tools" aria-label="All calculators"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>All</span></a>
+    <button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+  </div>
+</header>
+<main class="wrap">
+  
+  <div class="hero"><h1>Sri Lanka calculators <span class="si" style="color:var(--muted);font-weight:600">· ගණක යන්ත්‍ර</span></h1><p>Quick, accurate calculators made for Sri Lanka, using the rates in force today. Free, no sign-up, and nothing you enter leaves your phone.</p></div>
+  <div class="tools"><a class="tool" href="nic/"><span class="ic si" aria-hidden="true">🪪</span><div><b>NIC number decoder</b><span>Birthday, age and gender from a NIC. Old ↔ new NIC converter.</span></div></a><a class="tool" href="salary-calculator/"><span class="ic si" aria-hidden="true">💰</span><div><b>Salary &amp; APIT calculator</b><span>Take-home pay after APIT (PAYE) tax and EPF, plus ETF.</span></div></a><a class="tool" href="ceb-bill-calculator/"><span class="ic si" aria-hidden="true">💡</span><div><b>CEB bill calculator</b><span>Electricity bill from units, with the current domestic tariff.</span></div></a><a class="tool" href="loan-calculator/"><span class="ic si" aria-hidden="true">🏦</span><div><b>Loan &amp; lease calculator</b><span>Monthly instalment, total interest and payment schedule.</span></div></a></div>
+  <section class="info" id="tools"><div class="answer"><p><b>Quick answer:</b> This site has four free calculators for Sri Lanka: a NIC decoder (birthday, age and gender from a NIC number), a salary calculator (APIT tax, EPF and take-home pay), a CEB electricity bill calculator using the tariff effective 11 May 2026, and a loan or lease instalment calculator.</p><p class="updated">Updated December 2026 · Free · No sign-up · Nothing is uploaded</p></div><div class="card faq"><h2 style="font-size:18px;margin:0 0 14px">Frequently asked questions – නිතර අසන ප්‍රශ්න</h2><details><summary>Are these calculators free?</summary><p>Yes. All calculators are free, with no sign-up and no ads.</p></details><details><summary>Are the rates up to date?</summary><p>Each page shows the rate table it uses and the date it took effect. The salary calculator uses the APIT table in force since 1 April 2025, and the CEB calculator uses the domestic tariff effective 11 May 2026.</p></details><details><summary>Is my NIC number or salary stored?</summary><p>No. Every calculation runs in your browser. Nothing is sent to a server.</p></details></div><div><h2>More free Sri Lanka calculators</h2></div><div class="tools"><a class="tool" href="nic/"><span class="ic si" aria-hidden="true">🪪</span><div><b>NIC number decoder</b><span>Birthday, age and gender from a NIC. Old ↔ new NIC converter.</span></div></a><a class="tool" href="salary-calculator/"><span class="ic si" aria-hidden="true">💰</span><div><b>Salary &amp; APIT calculator</b><span>Take-home pay after APIT (PAYE) tax and EPF, plus ETF.</span></div></a><a class="tool" href="ceb-bill-calculator/"><span class="ic si" aria-hidden="true">💡</span><div><b>CEB bill calculator</b><span>Electricity bill from units, with the current domestic tariff.</span></div></a><a class="tool" href="loan-calculator/"><span class="ic si" aria-hidden="true">🏦</span><div><b>Loan &amp; lease calculator</b><span>Monthly instalment, total interest and payment schedule.</span></div></a><a class="tool" href="https://veyndesk.github.io/sinhala/"><span class="ic si" aria-hidden="true">අ</span><div><b>Sinhala tools</b><span>Singlish to Sinhala typing, keyboard, FM to Unicode.</span></div></a><a class="tool" href="https://veyndesk.github.io/Locationtracker/tools/"><span class="ic si" aria-hidden="true">📍</span><div><b>Location tools</b><span>Where am I, postal code, land area in perches.</span></div></a></div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© <span id="year"></span> <a href="https://veyndesk.github.io/">Veyndesk</a></span>
+    <a href="./">Sri Lanka Calculators</a>
+    <a href="https://veyndesk.github.io/sinhala/">Sinhala tools</a>
+    <a href="https://veyndesk.github.io/Locationtracker/tools/">Location tools</a>
+    <a href="https://github.com/veyndesk/lk-calculators" rel="noopener">Source on GitHub</a>
+    <span>Estimates only. Nothing you enter is uploaded.</span>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/calc.js"></script>
+
+<script>
+
+</script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+# Sri Lanka Calculators by Veyndesk
+
+> Free calculators for Sri Lanka that run entirely in the browser. Nothing entered is uploaded. Figures are estimates.
+> Site: https://veyndesk.github.io/lk-calculators/  ·  Publisher: Veyndesk (https://veyndesk.github.io/)
+
+## Tools
+- [NIC number decoder](https://veyndesk.github.io/lk-calculators/nic/): date of birth, age and gender from a Sri Lankan NIC; converts old (9 digits + V/X) to new (12 digits). Rules: old NIC = YY + DDD + 3-digit serial + check digit + letter; new NIC = YYYY + DDD + 4-digit serial + check digit; DDD above 500 means female (subtract 500); the day number always counts February as 29 days, so 1 March is day 61. Old to new: prefix 19 and insert 0 after the fifth digit (741922757V → 197419202757).
+- [Salary and APIT calculator](https://veyndesk.github.io/lk-calculators/salary-calculator/): take-home pay from gross monthly salary. APIT (IRD Table 01, in force since 1 April 2025, still current for 2026/27): first Rs 1,800,000 a year (Rs 150,000 a month) tax free; next Rs 1,000,000 at 6%; next Rs 500,000 at 18%; next Rs 500,000 at 24%; next Rs 500,000 at 30%; balance at 36%. EPF: employee 8%, employer 12%. ETF: employer 3%. EPF is not deducted before APIT. Example: Rs 250,000 gross → APIT Rs 8,000, EPF Rs 20,000, take-home Rs 222,000.
+- [CEB electricity bill calculator](https://veyndesk.github.io/lk-calculators/ceb-bill-calculator/): domestic tariff effective 11 May 2026 (CEB and LECO). Use of 0–60 units: Rs 5 (first 30) and Rs 9 (31–60), fixed charge Rs 80 or Rs 210. Use of 61–180 units: Rs 14 (first 60), Rs 20 (61–90), Rs 28 (91–120), Rs 44 (121–180), fixed charge Rs 400 / 1,000 / 1,500. Above 180 units: Rs 32.50 for the first 180 and Rs 100 for each unit above, fixed charge Rs 2,500. SSCL 2.5% is added. Examples before SSCL: 60 units Rs 630; 61 units Rs 1,260; 120 units Rs 3,280; 180 units Rs 6,420; 181 units Rs 8,450.
+- [Loan and lease calculator](https://veyndesk.github.io/lk-calculators/loan-calculator/): reducing-balance monthly instalment, total interest and yearly schedule.
+
+## Related
+- [Sinhala tools](https://veyndesk.github.io/sinhala/): Singlish to Sinhala typing, Sinhala keyboard, FM Abhaya to Unicode.
+- [Location tools](https://veyndesk.github.io/Locationtracker/tools/): where am I, postal code, compass and Qibla, land area in perches.
