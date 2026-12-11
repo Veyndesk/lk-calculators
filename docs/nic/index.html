@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NIC Birthday Finder – Sri Lanka NIC to Date of Birth &amp; Gender</title>
+<meta name="description" content="Find the birthday, age and gender from a Sri Lankan NIC number, and convert an old NIC (9 digits + V) to the new 12-digit NIC. Free, instant, nothing stored.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://veyndesk.github.io/lk-calculators/nic/">
+<link rel="alternate" hreflang="en" href="https://veyndesk.github.io/lk-calculators/nic/"><link rel="alternate" hreflang="si" href="https://veyndesk.github.io/lk-calculators/nic/"><link rel="alternate" hreflang="x-default" href="https://veyndesk.github.io/lk-calculators/nic/">
+<meta name="theme-color" content="#f5f6f8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0d12" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Veyndesk">
+<meta property="og:title" content="NIC Birthday Finder – Sri Lanka NIC to Date of Birth &amp; Gender"><meta property="og:description" content="Find the birthday, age and gender from a Sri Lankan NIC number, and convert an old NIC (9 digits + V) to the new 12-digit NIC. Free, instant, nothing stored.">
+<meta property="og:url" content="https://veyndesk.github.io/lk-calculators/nic/"><meta property="og:image" content="https://veyndesk.github.io/lk-calculators/og-image.png"><meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="si_LK">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preload" href="../vendor/fonts/noto-sans-sinhala-sinhala-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/tools.css">
+<style>
+@font-face{font-family:"Noto Sans Sinhala";font-weight:400;font-display:swap;src:url(../vendor/fonts/noto-sans-sinhala-sinhala-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Noto Sans Sinhala";font-weight:700;font-display:swap;src:url(../vendor/fonts/noto-sans-sinhala-sinhala-700-normal.woff2) format("woff2")}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Sinhala","Iskoola Pota",sans-serif}
+.si{font-family:"Noto Sans Sinhala","Iskoola Pota","Nirmala UI",sans-serif}
+textarea{font:inherit;font-size:18px;line-height:1.7;width:100%;min-height:150px;padding:14px;border:1px solid var(--border);border-radius:14px;background:var(--surface-2);color:var(--text);resize:vertical}
+textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.out{font-size:clamp(20px,4.6vw,26px);line-height:1.75;min-height:120px;white-space:pre-wrap;overflow-wrap:anywhere;padding:14px;border-radius:14px;background:var(--surface);border:1px dashed var(--border)}
+.out:empty::before{content:attr(data-empty);color:var(--muted);font-size:16px}
+.answer{border-left:4px solid var(--accent);background:var(--surface);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.answer p{margin:0}
+.map-table{width:100%;border-collapse:collapse;font-size:15px}
+.map-table th,.map-table td{padding:8px 10px;border-bottom:1px solid var(--border);text-align:left}
+.map-table th{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.map-table td.si{font-size:22px}
+.map-table code{font-size:14px}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.cols{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.updated{font-size:13px;color:var(--muted);margin:6px 0 0}
+
+.form{display:grid;gap:12px}
+.form label.field{font-size:14px}
+.big-in{font-size:22px!important;font-family:var(--mono);min-height:56px!important;letter-spacing:.02em}
+.lines{display:grid;gap:0;margin:0}
+.lines>div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--border);font-size:15.5px}
+.lines>div:last-child{border-bottom:0}
+.lines{min-width:0}.lines>div>span{min-width:0}.lines b{font-family:var(--mono);text-align:right;overflow-wrap:anywhere;font-size:15px}
+.lines .total{font-weight:700;font-size:17px}
+.lines .minus b{color:var(--bad)}
+.err{color:var(--bad);font-size:14.5px;margin:8px 0 0;min-height:1.4em}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.chips button{min-height:36px;padding:4px 12px;font-size:13.5px;border-radius:99px;font-family:var(--mono);font-weight:500}
+.rates-note{font-size:13.5px;color:var(--muted)}
+.map-table td.num,.map-table th.num{text-align:right;font-family:var(--mono)}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "@id": "https://veyndesk.github.io/lk-calculators/nic/#app", "name": "NIC number decoder", "alternateName": ["NIC birthday finder", "Old NIC to new NIC converter", "ජාතික හැඳුනුම්පත් අංකය"], "url": "https://veyndesk.github.io/lk-calculators/nic/", "description": "Find the birthday, age and gender from a Sri Lankan NIC number, and convert an old NIC (9 digits + V) to the new 12-digit NIC. Free, instant, nothing stored.", "inLanguage": ["en", "si"], "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "dateModified": "2026-12-10", "featureList": ["Date of birth, age, weekday and gender from a NIC", "Old 9-digit NIC to new 12-digit NIC and back", "Validation with clear error messages"], "publisher": {"@type": "Organization", "name": "Veyndesk", "url": "https://veyndesk.github.io/", "sameAs": ["https://github.com/veyndesk"]}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Sri Lanka Calculators", "item": "https://veyndesk.github.io/lk-calculators/"}, {"@type": "ListItem", "position": 2, "name": "NIC number decoder", "item": "https://veyndesk.github.io/lk-calculators/nic/"}]}, {"@type": "HowTo", "name": "How to find a birthday from a NIC number", "step": [{"@type": "HowToStep", "position": 1, "name": "Type the NIC number", "text": "Old format (9 digits and V or X) or the new 12-digit format."}, {"@type": "HowToStep", "position": 2, "name": "Read the birthday", "text": "The date of birth, age, weekday and gender appear instantly."}, {"@type": "HowToStep", "position": 3, "name": "Convert the format", "text": "The same card in the other format is shown below, ready to copy."}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I convert an old NIC to the new NIC number?", "acceptedAnswer": {"@type": "Answer", "text": "Put 19 in front of the number, add a 0 after the fifth digit of the old number, and drop the letter. 741922757V becomes 197419202757."}}, {"@type": "Question", "name": "How do I know the gender from a NIC?", "acceptedAnswer": {"@type": "Answer", "text": "Look at the three-digit day number. If it is 500 or more, the holder is female and the real day number is that value minus 500. Below 500 means male."}}, {"@type": "Question", "name": "Why is the birthday one day off on some websites?", "acceptedAnswer": {"@type": "Answer", "text": "The NIC day number always counts February as 29 days, even in years that are not leap years. So 1 March is always day 61. Tools that ignore this show the wrong date for birthdays after February in non-leap years."}}, {"@type": "Question", "name": "What do V and X mean at the end of an old NIC?", "acceptedAnswer": {"@type": "Answer", "text": "V generally meant the holder was eligible to vote when the card was issued, and X meant not eligible. The new 12-digit NIC has no letter."}}, {"@type": "Question", "name": "Is the NIC number I type saved?", "acceptedAnswer": {"@type": "Answer", "text": "No. The number is decoded in your browser and is never sent anywhere."}}]}]}</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#2f6bff"/><text x="16" y="22" text-anchor="middle" font-size="15" font-weight="800" fill="#fff" font-family="system-ui, sans-serif">Rs</text></svg><span>Sri Lanka Calculators<small>by Veyndesk</small></span></a>
+    <div class="spacer"></div>
+    <a class="btn small-btn" href="../#tools" aria-label="All calculators"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>All</span></a>
+    <button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+  </div>
+</header>
+<main class="wrap">
+  <p class="crumbs"><a href="../">Sri Lanka Calculators</a> › NIC number decoder</p>
+  <div class="hero"><h1>NIC number decoder <span class="si" style="color:var(--muted);font-weight:600">· හැඳුනුම්පත් අංකය</span></h1><p>Type a Sri Lankan NIC number to see the date of birth, age and gender, and to convert between the old and new formats.</p></div>
+  
+<div class="stack">
+  <div class="card">
+    <label class="label" for="nic">NIC number (old or new)</label>
+    <input type="text" id="nic" class="big-in" style="margin-top:8px" inputmode="text" autocapitalize="characters" autocomplete="off" spellcheck="false" maxlength="14" placeholder="911042754V or 199110402754">
+    <div class="chips"><button type="button" data-n="741922757V">741922757V</button><button type="button" data-n="199260100123">199260100123</button></div>
+    <p class="err" id="err" role="alert"></p>
+  </div>
+  <div class="result hidden" id="res" aria-live="polite">
+    <div class="k">Date of birth · උපන් දිනය</div>
+    <div class="v" id="dob" style="font-size:clamp(28px,8vw,44px)"></div>
+    <p class="sub" id="dobSub"></p>
+    <div class="row"><button class="primary big-btn" id="copyBtn">📋 Copy details</button></div>
+  </div>
+  <div class="card hidden" id="detail">
+    <div class="lines" id="lines"></div>
+  </div>
+</div>
+  <section class="info" id="tools"><div class="answer"><p><b>Quick answer:</b> A Sri Lankan NIC number contains the holder's birth year and the day of the year they were born. In an old NIC such as 741922757V, 74 is the year 1974 and 192 is the day number, which is 10 July. If the day number is above 500 the holder is female, and you subtract 500. The new 12-digit NIC writes the year in full: 197419202757.</p><p class="updated">Updated December 2026 · Free · No sign-up · Nothing is uploaded</p></div><div><h2>How to find a birthday from a NIC number</h2></div><div class="steps"><div class="card"><h3><b>1</b>Type the NIC number</h3><p>Old format (9 digits and V or X) or the new 12-digit format.</p></div><div class="card"><h3><b>2</b>Read the birthday</h3><p>The date of birth, age, weekday and gender appear instantly.</p></div><div class="card"><h3><b>3</b>Convert the format</h3><p>The same card in the other format is shown below, ready to copy.</p></div></div><div><h2>How a NIC number is built</h2></div>
+<div class="cols">
+ <div class="card tablewrap"><div class="card-h"><h3 class="label">Old NIC · 74 192 275 7 V</h3></div><table class="map-table"><tbody>
+  <tr><td><code>74</code></td><td>Birth year (1974)</td></tr><tr><td><code>192</code></td><td>Day of the year. Add 500 for women (692).</td></tr>
+  <tr><td><code>275</code></td><td>Serial number</td></tr><tr><td><code>7</code></td><td>Check digit</td></tr><tr><td><code>V</code></td><td>V or X letter</td></tr></tbody></table></div>
+ <div class="card tablewrap"><div class="card-h"><h3 class="label">New NIC · 1974 192 0275 7</h3></div><table class="map-table"><tbody>
+  <tr><td><code>1974</code></td><td>Birth year in full</td></tr><tr><td><code>192</code></td><td>Day of the year (same rule)</td></tr>
+  <tr><td><code>0275</code></td><td>Serial number with a 0 added in front</td></tr><tr><td><code>7</code></td><td>Check digit</td></tr></tbody></table></div>
+</div><div class="card faq"><h2 style="font-size:18px;margin:0 0 14px">Frequently asked questions – නිතර අසන ප්‍රශ්න</h2><details><summary>How do I convert an old NIC to the new NIC number?</summary><p>Put 19 in front of the number, add a 0 after the fifth digit of the old number, and drop the letter. 741922757V becomes 197419202757.</p></details><details><summary>How do I know the gender from a NIC?</summary><p>Look at the three-digit day number. If it is 500 or more, the holder is female and the real day number is that value minus 500. Below 500 means male.</p></details><details><summary>Why is the birthday one day off on some websites?</summary><p>The NIC day number always counts February as 29 days, even in years that are not leap years. So 1 March is always day 61. Tools that ignore this show the wrong date for birthdays after February in non-leap years.</p></details><details><summary>What do V and X mean at the end of an old NIC?</summary><p>V generally meant the holder was eligible to vote when the card was issued, and X meant not eligible. The new 12-digit NIC has no letter.</p></details><details><summary>Is the NIC number I type saved?</summary><p>No. The number is decoded in your browser and is never sent anywhere.</p></details></div><div><h2>More free Sri Lanka calculators</h2></div><div class="tools"><a class="tool" href="../nic/" aria-current="page"><span class="ic si" aria-hidden="true">🪪</span><div><b>NIC number decoder</b><span>Birthday, age and gender from a NIC. Old ↔ new NIC converter.</span></div></a><a class="tool" href="../salary-calculator/"><span class="ic si" aria-hidden="true">💰</span><div><b>Salary &amp; APIT calculator</b><span>Take-home pay after APIT (PAYE) tax and EPF, plus ETF.</span></div></a><a class="tool" href="../ceb-bill-calculator/"><span class="ic si" aria-hidden="true">💡</span><div><b>CEB bill calculator</b><span>Electricity bill from units, with the current domestic tariff.</span></div></a><a class="tool" href="../loan-calculator/"><span class="ic si" aria-hidden="true">🏦</span><div><b>Loan &amp; lease calculator</b><span>Monthly instalment, total interest and payment schedule.</span></div></a><a class="tool" href="https://veyndesk.github.io/sinhala/"><span class="ic si" aria-hidden="true">අ</span><div><b>Sinhala tools</b><span>Singlish to Sinhala typing, keyboard, FM to Unicode.</span></div></a><a class="tool" href="https://veyndesk.github.io/Locationtracker/tools/"><span class="ic si" aria-hidden="true">📍</span><div><b>Location tools</b><span>Where am I, postal code, land area in perches.</span></div></a></div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© <span id="year"></span> <a href="https://veyndesk.github.io/">Veyndesk</a></span>
+    <a href="../">Sri Lanka Calculators</a>
+    <a href="https://veyndesk.github.io/sinhala/">Sinhala tools</a>
+    <a href="https://veyndesk.github.io/Locationtracker/tools/">Location tools</a>
+    <a href="https://github.com/veyndesk/lk-calculators" rel="noopener">Source on GitHub</a>
+    <span>Estimates only. Nothing you enter is uploaded.</span>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="../assets/calc.js"></script>
+
+<script>
+
+const { $, copy } = UI;
+let last = null;
+function run() {
+  const r = LK.decodeNIC($('nic').value); last = r.ok ? r : null;
+  $('err').textContent = r.ok ? '' : r.error;
+  $('res').classList.toggle('hidden', !r.ok); $('detail').classList.toggle('hidden', !r.ok);
+  if (!r.ok) return;
+  $('dob').textContent = r.dobText;
+  $('dobSub').textContent = r.weekday + ' · ' + r.gender + ' (' + r.genderSi + ') · ' + r.age + ' years old';
+  const rows = [['Gender · ස්ත්‍රී/පුරුෂ', r.gender], ['Age today · වයස', r.age + ' years'], ['Born on a', r.weekday], ['Date (YYYY-MM-DD)', r.iso],
+    ['New NIC (12 digits)', r.newNic], ['Old NIC', r.oldNic || 'No old-format number exists'], ['Format entered', r.format === 'old' ? 'Old (9 digits + letter)' : 'New (12 digits)']];
+  if (r.voter) rows.push(['Letter', r.voter]);
+  $('lines').innerHTML = rows.map(([k, v]) => '<div><span>' + k + '</span><b>' + v + '</b></div>').join('');
+}
+$('nic').addEventListener('input', run);
+document.querySelectorAll('.chips [data-n]').forEach((b) => b.addEventListener('click', () => { $('nic').value = b.dataset.n; run(); }));
+$('copyBtn').addEventListener('click', () => last && copy('NIC ' + $('nic').value.trim().toUpperCase() + '\nDate of birth: ' + last.dobText + ' (' + last.weekday + ')\nGender: ' + last.gender + '\nAge: ' + last.age + '\nNew NIC: ' + last.newNic + (last.oldNic ? '\nOld NIC: ' + last.oldNic : ''), 'Details'));
+
+</script>
+</body>
+</html>
