@@ -20,7 +20,8 @@ TOOLS = [
     ("loan-calculator/", "🏦", "Loan & lease calculator", "Monthly instalment, total interest and payment schedule."),
 ]
 SISTER = [("https://veyndesk.github.io/sinhala/", "අ", "Sinhala tools", "Singlish to Sinhala typing, keyboard, FM to Unicode."),
-          ("https://veyndesk.github.io/Locationtracker/tools/", "📍", "Location tools", "Where am I, postal code, land area in perches.")]
+          ("https://veyndesk.github.io/Locationtracker/tools/", "📍", "Location tools", "Where am I, postal code, land area in perches."),
+          ("https://veyndesk.github.io/device-test/", "✓", "Device tests", "Mic, webcam, speaker, keyboard, mouse and dead pixel tests.")]
 
 LOGO = ('<svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#2f6bff"/>'
         '<text x="16" y="22" text-anchor="middle" font-size="15" font-weight="800" fill="#fff" '
